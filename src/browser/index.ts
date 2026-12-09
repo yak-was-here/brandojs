@@ -1,7 +1,7 @@
 import { bRando, Options } from "../bRando";
 
 /**
- * A function for creating a background changer ({@link bRando} instance) in the web browser environment. It accepts an {@link Options} object. A usage example can be found in [the readme](https://github.com/isaacyakl/brandojs#-usage).
+ * A function for creating a background changer ({@link bRando} instance) in the web browser environment. It accepts an {@link Options} object. A usage example can be found in [the readme](https://github.com/yak-was-here/brandojs#-usage).
  *
  * ### Demo
  * Create a demo instance for testing or verifying correct installation by omitting the {@link Options} parameter.

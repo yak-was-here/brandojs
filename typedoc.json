@@ -5,14 +5,14 @@
 	"name": "bRando.js",
 	"readme": "none",
 	"sidebarLinks": {
-		"Readme": "https://github.com/isaacyakl/brandojs",
-		"Demo": "https://brandojs.isaacyakl.com",
-		"Usage": "https://brandojs.isaacyakl.com/#usage",
-		"Coverage": "https://brandojs.isaacyakl.com/coverage/lcov-report/"
+		"Readme": "https://github.com/yak-was-here/brandojs",
+		"Demo": "https://brandojs.yak-was-here.com",
+		"Usage": "https://brandojs.yak-was-here.com/#usage",
+		"Coverage": "https://brandojs.yak-was-here.com/coverage/lcov-report/"
 	},
 	"includeVersion": true,
 	"searchInComments": true,
 	"includes": "./src/docs",
-	"titleLink": "https://brandojs.isaacyakl.com",
+	"titleLink": "https://brandojs.yak-was-here.com",
 	"gaID": "G-ZEEM3GS7SB"
 }

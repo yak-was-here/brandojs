@@ -37,7 +37,7 @@ This will create a background changer with demo backgrounds on the `<body>` elem
 
 ## Usage
 
-Create a new background changer by calling the [`create()`](https://brandojs.isaacyakl.com/docs/functions/create.html) function from the bRando library and passing it an [`options`](https://brandojs.isaacyakl.com/docs/interfaces/Options.html) object containing the desired settings.
+Create a new background changer by calling the [`create()`](https://brandojs.yak-was-here.com/docs/functions/create.html) function from the bRando library and passing it an [`options`](https://brandojs.yak-was-here.com/docs/interfaces/Options.html) object containing the desired settings.
 
 ```javascript
 const options = {
@@ -61,9 +61,9 @@ const bgChanger = bRando.create(options); // create background changer with the 
 bgChanger.next(); // remove this line if you want a smooth first transition
 ```
 
-[All options](https://brandojs.isaacyakl.com/docs/interfaces/Options.html) are optional and have default values if they are not included in the options object.
+[All options](https://brandojs.yak-was-here.com/docs/interfaces/Options.html) are optional and have default values if they are not included in the options object.
 
-Learn how to control the background changer that is returned by referring to [the bRando class documentation](https://brandojs.isaacyakl.com/docs/classes/bRando.html).
+Learn how to control the background changer that is returned by referring to [the bRando class documentation](https://brandojs.yak-was-here.com/docs/classes/bRando.html).
 
 ### ℹ️ Preload Images
 
