@@ -27,7 +27,7 @@
 	],
 	"repository": {
 		"type": "git",
-		"url": "https://github.com/isaacyakl/brandojs.git"
+		"url": "https://github.com/yak-was-here/brandojs.git"
 	},
 	"keywords": [
 		"CSS",
@@ -44,12 +44,12 @@
 		"javascript",
 		"typescript"
 	],
-	"author": "Isaac 'yak' L. <i@isaacyakl.com> (https://www.isaacyakl.com/)",
+	"author": "Isaac 'yak' L. <i@isaacyakl.com> (https://www.yak-was-here.com/)",
 	"license": "MIT",
 	"bugs": {
-		"url": "https://github.com/isaacyakl/brandojs/issues"
+		"url": "https://github.com/yak-was-here/brandojs/issues"
 	},
-	"homepage": "https://brandojs.isaacyakl.com",
+	"homepage": "https://brandojs.yak-was-here.com",
 	"browserslist": [
 		"defaults"
 	],

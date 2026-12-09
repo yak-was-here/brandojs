@@ -7,13 +7,13 @@
  
 <!-- prettier-ignore-start -->
 <p align="center">
-<a href="https://www.npmjs.com/package/brandojs"><img alt="npm" src="https://img.shields.io/npm/v/brandojs?style=flat-square"></a> <a href="https://github.com/isaacyakl/brandojs/blob/master/dist/bRando.js"><img alt="GitHub file size in bytes" src="https://img.shields.io/github/size/isaacyakl/brandojs/dist/bRando.js?style=flat-square"></a> <a href="https://github.com/isaacyakl/brandojs/blob/master/LICENSE"><img alt="NPM" src="https://img.shields.io/npm/l/brandojs?style=flat-square"></a>
+<a href="https://www.npmjs.com/package/brandojs"><img alt="npm" src="https://img.shields.io/npm/v/brandojs?style=flat-square"></a> <a href="https://github.com/yak-was-here/brandojs/blob/master/dist/bRando.js"><img alt="GitHub file size in bytes" src="https://img.shields.io/github/size/yak-was-here/brandojs/dist/bRando.js?style=flat-square"></a> <a href="https://github.com/yak-was-here/brandojs/blob/master/LICENSE"><img alt="NPM" src="https://img.shields.io/npm/l/brandojs?style=flat-square"></a>
 </p>
 <p align="center">
 <a href="https://www.npmjs.com/package/brandojs"><img alt="npm" src="https://img.shields.io/npm/dw/brandojs?style=flat-square"/></a>
 <a href="https://libraries.io/npm/brandojs"><img alt="Libraries.io dependency status for latest release" src="https://img.shields.io/librariesio/release/npm/brandojs?style=flat-square"/></a>
-<a href="https://brandojs.isaacyakl.com/coverage/lcov-report/"><img alt="coverage" src="./src/readme/coverage.svg"/></a>
-<a href="https://brandojs.isaacyakl.com"><img alt="GitHub deployments" src="https://img.shields.io/github/deployments/isaacyakl/brandojs/Production?label=site&style=flat-square"/></a>
+<a href="https://brandojs.yak-was-here.com/coverage/lcov-report/"><img alt="coverage" src="./src/readme/coverage.svg"/></a>
+<a href="https://brandojs.yak-was-here.com"><img alt="GitHub deployments" src="https://img.shields.io/github/deployments/yak-was-here/brandojs/Production?label=site&style=flat-square"/></a>
 </p>
 <!-- prettier-ignore-end -->
 
@@ -22,11 +22,11 @@
 </p>
 <p align="center">
   <b>Compatibility:</b> ✔️Vanilla JavaScript ❌React.js (<a href="#-to-do">Coming soon</a>)<br>
-  <b>Demo:</b> <a href="https://brandojs.isaacyakl.com">https://brandojs.isaacyakl.com</a>
+  <b>Demo:</b> <a href="https://brandojs.yak-was-here.com">https://brandojs.yak-was-here.com</a>
 </p>
 <p align="center">
-  <a href="https://twitter.com/isaacyakl"><img alt="Twitter Follow" src="https://img.shields.io/twitter/follow/isaacyakl?style=social"></a> <a href="https://github.com/isaacyakl"><img alt="GitHub followers" src="https://img.shields.io/github/followers/isaacyakl?style=social"></a><br>
-  <sub>Created by: <a href="https://github.com/isaacyakl">yak</a></sub>
+  <a href="https://twitter.com/isaacyakl"><img alt="Twitter Follow" src="https://img.shields.io/twitter/follow/isaacyakl?style=social"></a> <a href="https://github.com/yak-was-here"><img alt="GitHub followers" src="https://img.shields.io/github/followers/yak-was-here?style=social"></a><br>
+  <sub>Created by: <a href="https://github.com/yak-was-here">yak</a></sub>
 <p>
 <details>
 <summary>📖 Table of Contents</summary>
@@ -128,7 +128,7 @@ This will create a background changer with demo backgrounds on the `<body>` elem
 
 ## ➤ Usage
 
-Create a new background changer by calling the [`create()`](https://brandojs.isaacyakl.com/docs/functions/create.html) function from the bRando library and passing it an [`options`](https://brandojs.isaacyakl.com/docs/interfaces/Options.html) object containing the desired settings.
+Create a new background changer by calling the [`create()`](https://brandojs.yak-was-here.com/docs/functions/create.html) function from the bRando library and passing it an [`options`](https://brandojs.yak-was-here.com/docs/interfaces/Options.html) object containing the desired settings.
 
 ```javascript
 const options = {
@@ -152,9 +152,9 @@ const bgChanger = bRando.create(options); // create background changer with the 
 bgChanger.next(); // remove this line if you want a smooth first transition
 ```
 
-[All options](https://brandojs.isaacyakl.com/docs/interfaces/Options.html) are optional and have default values if they are not included in the options object.
+[All options](https://brandojs.yak-was-here.com/docs/interfaces/Options.html) are optional and have default values if they are not included in the options object.
 
-Learn how to control the background changer that is returned by referring to [the bRando class documentation](https://brandojs.isaacyakl.com/docs/classes/bRando.html).
+Learn how to control the background changer that is returned by referring to [the bRando class documentation](https://brandojs.yak-was-here.com/docs/classes/bRando.html).
 
 ### ℹ️ Preload Images
 
@@ -176,7 +176,7 @@ Learn how to control the background changer that is returned by referring to [th
 
 ## ➤ API Documentation
 
-[Full documentation](https://brandojs.isaacyakl.com/docs/)
+[Full documentation](https://brandojs.yak-was-here.com/docs/)
 
 
 [![-----------------------------------------------------](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png)](#to-do)
@@ -191,14 +191,14 @@ Features and fixes planned for development.
 
 ### Ideas
 
-Ideas I have thought up but will not add unless [requested](https://github.com/isaacyakl/brandojs/issues/new/choose).
+Ideas I have thought up but will not add unless [requested](https://github.com/yak-was-here/brandojs/issues/new/choose).
 
 -  Add event hooks:
    -  onChange()
    -  afterChange()
 -  Add previous()
 
-Have a feature request? Create a [new issue](https://github.com/isaacyakl/brandojs/issues/new/choose) and select the "Feature request" type OR write the feature yourself and create a pull request.
+Have a feature request? Create a [new issue](https://github.com/yak-was-here/brandojs/issues/new/choose) and select the "Feature request" type OR write the feature yourself and create a pull request.
 
 
 
@@ -206,7 +206,7 @@ Have a feature request? Create a [new issue](https://github.com/isaacyakl/brando
 
 ## ➤ Issues
 
-Found a 🐛? Create a [new issue](https://github.com/isaacyakl/brandojs/issues/new/choose) or propose a fix by creating a pull request.
+Found a 🐛? Create a [new issue](https://github.com/yak-was-here/brandojs/issues/new/choose) or propose a fix by creating a pull request.
 
 
 [![-----------------------------------------------------](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png)](#license)

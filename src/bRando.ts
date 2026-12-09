@@ -38,7 +38,7 @@ export interface Options {
 }
 
 /**
- * A class for automatically changing CSS backgrounds on any element in a random or sequential order &mdash; a background changer. A usage example can be found in [the readme](https://github.com/isaacyakl/brandojs#-usage).
+ * A class for automatically changing CSS backgrounds on any element in a random or sequential order &mdash; a background changer. A usage example can be found in [the readme](https://github.com/yak-was-here/brandojs#-usage).
  * @remarks
  * A background will never repeat (back-to-back) unless only one {@link Options.backgrounds background value} is given.
  */
@@ -175,7 +175,7 @@ export class bRando {
 	];
 
 	/**
-	 * Constructs a background changer and accepts an {@link Options} object. A usage example can be found in [the readme](https://github.com/isaacyakl/brandojs#-usage).
+	 * Constructs a background changer and accepts an {@link Options} object. A usage example can be found in [the readme](https://github.com/yak-was-here/brandojs#-usage).
 	 *
 	 * @remarks
 	 * [[include:first-background.md]]
