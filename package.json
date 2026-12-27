@@ -44,7 +44,7 @@
 		"javascript",
 		"typescript"
 	],
-	"author": "Isaac 'yak' L. <yak@isaacyakl.com> (https://www.yak-was-here.com/)",
+	"author": "yak <yak@isaacyakl.com> (https://www.yak-was-here.com/)",
 	"license": "MIT",
 	"bugs": {
 		"url": "https://github.com/yak-was-here/brandojs/issues"
